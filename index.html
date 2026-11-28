@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
     <!-- 1. Базовые технические настройки -->
     <meta charset="UTF-8">
@@ -8,7 +9,8 @@
 
     <!-- 2. Главные SEO-теги для поисковиков (Яндекс и Google) -->
     <title>Ольга Борисова — Веб-дизайнер | Разработка сайтов и интерфейсов</title>
-    <meta name="description" content="Портфолио веб-дизайнера Ольги Борисовой. Проектирование удобных сайтов, дизайн-систем и интерфейсов с уникальным кодом без шаблонов и конструкторов.">
+    <meta name="description"
+        content="Портфолио веб-дизайнера Ольги Борисовой. Проектирование удобных сайтов, дизайн-систем и интерфейсов с уникальным кодом без шаблонов и конструкторов.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://olivit.ru">
 
@@ -16,7 +18,8 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://olivit.ru">
     <meta property="og:title" content="Ольга Борисова — Веб-дизайнер">
-    <meta property="og:description" content="Создаю продуманные сайты и интерфейсы. Индивидуальный дизайн и чистый код.">
+    <meta property="og:description"
+        content="Создаю продуманные сайты и интерфейсы. Индивидуальный дизайн и чистый код.">
     <!-- Картинка-превью (рекомендуемый размер 1200x630 px, положите в папку проекта) -->
     <!-- <meta property="og:image" content="https://olivit.ruog-preview.jpg"> -->
 
@@ -27,25 +30,66 @@
 
     <!-- 5. Подключение стилей -->
     <!-- <link rel="stylesheet" href="style.css"> -->
-     <style type="text/css">
+    <style type="text/css">
+        /* 1. Глобальный сброс box-sizing для всех элементов */
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+
         html {
             height: 100%;
-        } 
+            width: 100%;
+        }
 
         .myPage {
             display: flex;
             flex-direction: column;
             width: 100%;
-            height: 100%;
+            min-height: 100vh;
+            /* Лучше min-height вместо height, чтобы контент не обрезался */
             padding: 20px;
-            justify-content: space-around;
+            justify-content: space-between;
             align-items: center;
             text-align: center;
-            box-sizing: border-box;
             margin: 0;
         }
-     </style>
+
+        /* 2. Растягиваем промежуточные контейнеры внутри flex-родителя */
+        main,
+        #hero,
+        .behanceGallery {
+            width: 100%;
+            max-width: 1400px;
+            /* Ограничиваем максимальную ширину на огромных мониторах */
+        }
+
+        .unstyleHeader {
+            font-weight: normal;
+        }
+
+        .projectsGrid {
+            display: grid;
+            width: 100%;
+            max-height: 65vh;
+            overflow-y: auto;
+            /* Ограничиваем ширину колонки максимумом 404px и центрируем сетку */
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 404px));
+            justify-content: center;
+            gap: 24px;
+            padding-right: 8px;
+        }
+
+        .projectsGrid iframe {
+            width: 100%;
+            height: 316px;
+            border: none;
+            display: block;
+        }
+    </style>
 </head>
+
 <body class="myPage">
 
     <!-- Шапка сайта с навигацией -->
@@ -56,12 +100,57 @@
 
     <!-- Основное уникальное содержимое страницы (должен быть только один тег <main>) -->
     <main>
-        
+
         <!-- Первый экран -->
         <section id="hero">
             <!-- Главный заголовок страницы: строго один <h1> на всю страницу -->
             <h1>Веб-дизайнер Ольга&nbsp;Борисова</h1>
-            <p><i>Мой сайт ещё в разработке…</i></p>
+            <p>Мой сайт ещё в разработке…</p>
+            <div class="behanceGallery">
+                <h2 class="unstyleHeader">А пока можно посмотреть мои работы на Behance</h2>
+                <div class="projectsGrid">
+                    <article>
+                        <iframe src="https://www.behance.net/embed/project/258673143?ilo0=1" height="316" width="404"
+                            allowfullscreen lazyload frameborder="0" allow="clipboard-write"
+                            refererPolicy="strict-origin-when-cross-origin"></iframe>
+                    </article>
+                    <article>
+                        <iframe src="https://www.behance.net/embed/project/257660663?ilo0=1" height="316" width="404"
+                            allowfullscreen lazyload frameborder="0" allow="clipboard-write"
+                            refererPolicy="strict-origin-when-cross-origin"></iframe>
+                    </article>
+                    <article>
+                        <iframe src="https://www.behance.net/embed/project/257016647?ilo0=1" height="316" width="404"
+                            allowfullscreen lazyload frameborder="0" allow="clipboard-write"
+                            refererPolicy="strict-origin-when-cross-origin"></iframe>
+                    </article>
+                    <article>
+                        <iframe src="https://www.behance.net/embed/project/250400275?ilo0=1" height="316" width="404"
+                            allowfullscreen lazyload frameborder="0" allow="clipboard-write"
+                            refererPolicy="strict-origin-when-cross-origin"></iframe>
+                    </article>
+                    <article>
+                        <iframe src="https://www.behance.net/embed/project/257616069?ilo0=1" height="316" width="404"
+                            allowfullscreen lazyload frameborder="0" allow="clipboard-write"
+                            refererPolicy="strict-origin-when-cross-origin"></iframe>
+                    </article>
+                    <article>
+                        <iframe src="https://www.behance.net/embed/project/257616069?ilo0=1" height="316" width="404"
+                            allowfullscreen lazyload frameborder="0" allow="clipboard-write"
+                            refererPolicy="strict-origin-when-cross-origin"></iframe>
+                    </article>
+                    <article>
+                        <iframe src="https://www.behance.net/embed/project/244588119?ilo0=1" height="316" width="404"
+                            allowfullscreen lazyload frameborder="0" allow="clipboard-write"
+                            refererPolicy="strict-origin-when-cross-origin"></iframe>
+                    </article>
+                    <article>
+                        <iframe src="https://www.behance.net/embed/project/244588119?ilo0=1" height="316" width="404"
+                            allowfullscreen lazyload frameborder="0" allow="clipboard-write"
+                            refererPolicy="strict-origin-when-cross-origin"></iframe>
+                    </article>
+                </div>
+            </div>
         </section>
 
     </main>
@@ -70,11 +159,14 @@
     <footer id="contacts">
         <h2 style="display: none">Связаться со мной</h2>
         <address>
-            <div><a href="https://max.ru/u/f9LHodD0cOJmC1I8_vu_87KQbcLnIVuxFosrLOTNqB1Tu9cImUphWrtUnGo" target="_blank" rel="noopener noreferrer">Max</a></div>
-            <div><a href="https://www.behance.net/borisova_olga" target="_blank" rel="noopener noreferrer">Behance</a></div>
+            <div><a href="https://max.ru/u/f9LHodD0cOJmC1I8_vu_87KQbcLnIVuxFosrLOTNqB1Tu9cImUphWrtUnGo" target="_blank"
+                    rel="noopener noreferrer">Max</a></div>
+            <div><a href="https://www.behance.net/borisova_olga" target="_blank" rel="noopener noreferrer">Behance</a>
+            </div>
             <div><a href="https://t.me/enigma_ol" target="_blank" rel="noopener noreferrer">Telegram</a></div>
         </address>
     </footer>
 
 </body>
+
 </html>

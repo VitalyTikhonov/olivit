@@ -38,29 +38,39 @@
             box-sizing: border-box;
         }
 
-        html {
-            height: 100%;
+        html,
+        body {
+            height: 100dvh;
+            /* Учитываем выезжающую адресную строку на мобильных */
             width: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            /* Запрещаем прокрутку всей страницы целиком */
         }
 
         .myPage {
             display: flex;
             flex-direction: column;
             width: 100%;
-            min-height: 100vh;
-            padding: 20px;
+            height: 100dvh;
+            padding: 16px 20px;
             justify-content: space-between;
             align-items: center;
             text-align: center;
-            margin: 0;
         }
 
-        /* 2. Растягиваем промежуточные контейнеры внутри flex-родителя */
+        /* 2. Растягиваем промежуточные контейнеры и разрешаем им сжиматься по высоте */
         main,
         #hero,
         .behanceGallery {
+            display: flex;
+            flex-direction: column;
             width: 100%;
             max-width: 1400px;
+            flex: 1;
+            min-height: 0;
+            /* Обязательно для работы скролла внутри flex-блока */
         }
 
         .unstyleHeader {
@@ -70,11 +80,15 @@
         .projectsGrid {
             display: grid;
             width: 100%;
-            max-height: 65vh;
+            flex: 1;
+            /* Занимает строго оставшуюся высоту между шапкой и футером */
+            min-height: 0;
             overflow-y: auto;
             grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 404px));
             justify-content: center;
             gap: 24px;
+            overscroll-behavior: contain;
+            /* Блокирует дергание страницы при достижении конца списка */
 
             /* Скрываем скроллбар самой сетки */
             scrollbar-width: none;
@@ -99,6 +113,9 @@
 
         footer {
             width: 100%;
+            flex-shrink: 0;
+            /* Не даем футеру сжиматься или уезжать */
+            padding-top: 12px;
         }
 
         .contactsLine {
@@ -106,6 +123,8 @@
             display: flex;
             gap: 50px;
             justify-content: center;
+            font-style: normal;
+            /* Убираем стандартный курсив тега address */
         }
     </style>
 </head>
@@ -190,7 +209,6 @@
             <a href="https://max.ru/u/f9LHodD0cOJmC1I8_vu_87KQbcLnIVuxFosrLOTNqB1Tu9cImUphWrtUnGo" target="_blank"
                 rel="noopener noreferrer">Max</a>
             <a href="https://www.behance.net/borisova_olga" target="_blank" rel="noopener noreferrer">Behance</a>
-
             <a href="https://t.me/enigma_ol" target="_blank" rel="noopener noreferrer">Telegram</a>
         </address>
     </footer>

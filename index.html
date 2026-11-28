@@ -79,6 +79,16 @@
             justify-content: center;
             gap: 24px;
             padding-right: 8px;
+
+            /* 1. Скрываем скроллбар для Firefox */
+            scrollbar-width: none;
+            /* 2. Скрываем скроллбар для старых версий Edge/IE */
+            -ms-overflow-style: none;
+        }
+
+        /* 3. Скрываем скроллбар для Chrome, Яндекс Браузера, Safari и нового Edge */
+        .projectsGrid::-webkit-scrollbar {
+            display: none;
         }
 
         .projectsGrid iframe {
@@ -135,7 +145,7 @@
                             refererPolicy="strict-origin-when-cross-origin"></iframe>
                     </article>
                     <article>
-                        <iframe src="https://www.behance.net/embed/project/257616069?ilo0=1" height="316" width="404"
+                        <iframe src="https://www.behance.net/embed/project/257425289?ilo0=1" height="316" width="404"
                             allowfullscreen lazyload frameborder="0" allow="clipboard-write"
                             refererPolicy="strict-origin-when-cross-origin"></iframe>
                     </article>
@@ -145,7 +155,7 @@
                             refererPolicy="strict-origin-when-cross-origin"></iframe>
                     </article>
                     <article>
-                        <iframe src="https://www.behance.net/embed/project/244588119?ilo0=1" height="316" width="404"
+                        <iframe src="https://www.behance.net/embed/project/251201143?ilo0=1" height="316" width="404"
                             allowfullscreen lazyload frameborder="0" allow="clipboard-write"
                             refererPolicy="strict-origin-when-cross-origin"></iframe>
                     </article>

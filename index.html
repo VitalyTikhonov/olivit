@@ -21,7 +21,7 @@
     <meta property="og:description"
         content="Создаю продуманные сайты и интерфейсы. Индивидуальный дизайн и чистый код.">
     <!-- Картинка-превью (рекомендуемый размер 1200x630 px, положите в папку проекта) -->
-    <!-- <meta property="og:image" content="https://olivit.ruog-preview.jpg"> -->
+    <!-- <meta property="og:image" content="https://olivit.ru"> -->
 
     <!-- 4. Фавиконки (иконка сайта во вкладке браузера и в поиске) -->
     <!-- <link rel="icon" href="/favicon.ico" sizes="any">
@@ -48,7 +48,6 @@
             flex-direction: column;
             width: 100%;
             min-height: 100vh;
-            /* Лучше min-height вместо height, чтобы контент не обрезался */
             padding: 20px;
             justify-content: space-between;
             align-items: center;
@@ -62,7 +61,6 @@
         .behanceGallery {
             width: 100%;
             max-width: 1400px;
-            /* Ограничиваем максимальную ширину на огромных мониторах */
         }
 
         .unstyleHeader {
@@ -74,28 +72,29 @@
             width: 100%;
             max-height: 65vh;
             overflow-y: auto;
-            /* Ограничиваем ширину колонки максимумом 404px и центрируем сетку */
             grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 404px));
             justify-content: center;
             gap: 24px;
-            padding-right: 8px;
 
-            /* 1. Скрываем скроллбар для Firefox */
+            /* Скрываем скроллбар самой сетки */
             scrollbar-width: none;
-            /* 2. Скрываем скроллбар для старых версий Edge/IE */
             -ms-overflow-style: none;
         }
 
-        /* 3. Скрываем скроллбар для Chrome, Яндекс Браузера, Safari и нового Edge */
         .projectsGrid::-webkit-scrollbar {
             display: none;
         }
 
+        .projectsGrid article {
+            width: 100%;
+        }
+
         .projectsGrid iframe {
             width: 100%;
-            height: 316px;
+            height: 380px;
             border: none;
             display: block;
+            overflow: hidden;
         }
     </style>
 </head>
@@ -120,44 +119,52 @@
                 <h2 class="unstyleHeader">А пока можно посмотреть мои работы на Behance</h2>
                 <div class="projectsGrid">
                     <article>
-                        <iframe src="https://www.behance.net/embed/project/258673143?ilo0=1" height="316" width="404"
+                        <iframe src="https://www.behance.net/embed/project/258673143?ilo0=1" scrolling="no"
                             allowfullscreen lazyload frameborder="0" allow="clipboard-write"
-                            refererPolicy="strict-origin-when-cross-origin"></iframe>
+                            refererPolicy="strict-origin-when-cross-origin"
+                            title="Сайт для работы с товарными данными. B2B. SaaS-продукт"></iframe>
                     </article>
                     <article>
-                        <iframe src="https://www.behance.net/embed/project/257660663?ilo0=1" height="316" width="404"
+                        <iframe src="https://www.behance.net/embed/project/257660663?ilo0=1" scrolling="no"
                             allowfullscreen lazyload frameborder="0" allow="clipboard-write"
-                            refererPolicy="strict-origin-when-cross-origin"></iframe>
+                            refererPolicy="strict-origin-when-cross-origin"
+                            title="Часть 1: аудит сайта для психологов"></iframe>
                     </article>
                     <article>
-                        <iframe src="https://www.behance.net/embed/project/257016647?ilo0=1" height="316" width="404"
+                        <iframe src="https://www.behance.net/embed/project/257016647?ilo0=1" scrolling="no"
                             allowfullscreen lazyload frameborder="0" allow="clipboard-write"
-                            refererPolicy="strict-origin-when-cross-origin"></iframe>
+                            refererPolicy="strict-origin-when-cross-origin"
+                            title="Часть 2: редизайн интерфейса сайта для психологов"></iframe>
                     </article>
                     <article>
-                        <iframe src="https://www.behance.net/embed/project/250400275?ilo0=1" height="316" width="404"
+                        <iframe src="https://www.behance.net/embed/project/250400275?ilo0=1" scrolling="no"
                             allowfullscreen lazyload frameborder="0" allow="clipboard-write"
-                            refererPolicy="strict-origin-when-cross-origin"></iframe>
+                            refererPolicy="strict-origin-when-cross-origin"
+                            title="Мои рисунки с помощью графического планшета"></iframe>
                     </article>
                     <article>
-                        <iframe src="https://www.behance.net/embed/project/257616069?ilo0=1" height="316" width="404"
+                        <iframe src="https://www.behance.net/embed/project/257616069?ilo0=1" scrolling="no"
                             allowfullscreen lazyload frameborder="0" allow="clipboard-write"
-                            refererPolicy="strict-origin-when-cross-origin"></iframe>
+                            refererPolicy="strict-origin-when-cross-origin"
+                            title="Рекламные креативы для магазина премиальной техники"></iframe>
                     </article>
                     <article>
-                        <iframe src="https://www.behance.net/embed/project/257425289?ilo0=1" height="316" width="404"
+                        <iframe src="https://www.behance.net/embed/project/257425289?ilo0=1" scrolling="no"
                             allowfullscreen lazyload frameborder="0" allow="clipboard-write"
-                            refererPolicy="strict-origin-when-cross-origin"></iframe>
+                            refererPolicy="strict-origin-when-cross-origin"
+                            title="Креативы для косметической фирмы"></iframe>
                     </article>
                     <article>
-                        <iframe src="https://www.behance.net/embed/project/244588119?ilo0=1" height="316" width="404"
+                        <iframe src="https://www.behance.net/embed/project/244588119?ilo0=1" scrolling="no"
                             allowfullscreen lazyload frameborder="0" allow="clipboard-write"
-                            refererPolicy="strict-origin-when-cross-origin"></iframe>
+                            refererPolicy="strict-origin-when-cross-origin"
+                            title="Лендинг для конференции Yandex Pet Day"></iframe>
                     </article>
                     <article>
-                        <iframe src="https://www.behance.net/embed/project/251201143?ilo0=1" height="316" width="404"
+                        <iframe src="https://www.behance.net/embed/project/251201143?ilo0=1" scrolling="no"
                             allowfullscreen lazyload frameborder="0" allow="clipboard-write"
-                            refererPolicy="strict-origin-when-cross-origin"></iframe>
+                            refererPolicy="strict-origin-when-cross-origin"
+                            title="Сайт на Tilda для парикмахера"></iframe>
                     </article>
                 </div>
             </div>
